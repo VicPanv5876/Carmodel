@@ -1,0 +1,6 @@
+{
+  "name": "RS7 概念轿跑 · glTF 2.0 工作室",
+  "description": "基于 Three.js 参数化曲面构建的无标宽体轿跑 3D 概念车，完整遵循 Khronos glTF 2.0 PBR 材质扩展规范并支持一键导出标准 .glb 模型。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
